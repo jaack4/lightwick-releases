@@ -23,11 +23,7 @@
 
 <p align="center">
   <a href="https://lightwick.trade">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/workspace-dark.webp">
-      <source media="(prefers-color-scheme: light)" srcset="assets/workspace-light.webp">
-      <img src="assets/workspace-dark.webp" width="100%" alt="Lightwick macOS trading workspace">
-    </picture>
+    <img src="assets/workspace-dark.webp" width="100%" alt="Lightwick macOS trading workspace">
   </a>
 </p>
 
